@@ -1,16 +1,46 @@
-# React + Vite
+# QuinterShop 🛒
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple product listing page built with React as part of a Web Development bootcamp assignment.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Reusable `ProductCard` component rendered with different props
+- "Add to Cart" button with click counter per card
+- "Remove" button that decreases the count (never below 0)
+- "Out of Stock" label for unavailable products
+- Live total cart count displayed in the header (lifted state)
+- Responsive 2×2 product grid layout
 
-## React Compiler
+## Components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Component | Props |
+|---|---|
+| `PageHeader` | `storeName`, `tagline`, `totalCartCount` |
+| `ProductCard` | `name`, `price`, `category`, `inStock`, `cartCount`, `onAdd`, `onRemove` |
+| `PageFooter` | `footerText` |
 
-## Expanding the ESLint configuration
+## Concepts Covered
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Props** — passing data from parent to child components
+- **useState** — tracking cart counts per product
+- **Lifting state up** — managing all cart counts in `App` and passing them down
+- **Conditional rendering** — ternary operator and `&&` shorthand
+- **Reusable components** — one component used four times with different data
+
+## Tech Stack
+
+- React 18
+- Vite
+- CSS (Grid layout)
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+## Assignment
+
+React.js Assignment 2 — Props · useState · Reusable Components  
+Course: Web Development with React
